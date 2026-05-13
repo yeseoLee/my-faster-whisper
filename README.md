@@ -1,5 +1,5 @@
 ### 실행 방법
-./run_cuda.sh 051315 --model medium --device cuda --compute-type float16
+`./run_cuda.sh 051315 --model medium --device cuda --compute-type float16`
 
 ### 모델
 
